@@ -1,3 +1,5 @@
+服务器端代码的repository的地址是https://github.com/luqiuyuan/reactjs_course_backend，在使用此教程之前，先将代码clone到本地。
+
 1. 打开heroku.com，注册heroku账号。
 
 2. 点击右上角New按钮，点击Create new app。
