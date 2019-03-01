@@ -11,7 +11,8 @@
 
 - [手动修改Heroku中PostgreSQL数据库中的数据](https://github.com/luqiuyuan/reactjs_course/wiki/%E6%89%8B%E5%8A%A8%E4%BF%AE%E6%94%B9Heroku%E4%B8%ADPostgreSQL%E6%95%B0%E6%8D%AE%E5%BA%93%E4%B8%AD%E7%9A%84%E6%95%B0%E6%8D%AE)
 
--[重置Heroku中PostgreSQL数据库方法](https://github.com/luqiuyuan/reactjs_course/wiki/%E9%87%8D%E7%BD%AEHeroku%E4%B8%ADPostgreSQL%E6%95%B0%E6%8D%AE%E5%BA%93%E6%96%B9%E6%B3%95)
+- [重置Heroku中PostgreSQL数据库方法](https://github.com/luqiuyuan/reactjs_course/wiki/%E9%87%8D%E7%BD%AEHeroku%E4%B8%ADPostgreSQL%E6%95%B0%E6%8D%AE%E5%BA%93%E6%96%B9%E6%B3%95)
 
 ### React前端相关
+- [在Heroku上部署React App](https://github.com/luqiuyuan/reactjs_course/wiki/%E5%9C%A8Heroku%E4%B8%8A%E9%83%A8%E7%BD%B2%E7%BD%91%E9%A1%B5)
 
