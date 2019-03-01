@@ -1,7 +1,9 @@
 # Welcome to the reactjs_course wiki!
-## 导航
 
-### API 相关
+
+## API 相关
+
+下面是跟我们配套的后端逻辑相关的文档
 
 #### 部署
 
@@ -13,6 +15,9 @@
 
 - [重置Heroku中PostgreSQL数据库方法](https://github.com/luqiuyuan/reactjs_course/wiki/%E9%87%8D%E7%BD%AEHeroku%E4%B8%ADPostgreSQL%E6%95%B0%E6%8D%AE%E5%BA%93%E6%96%B9%E6%B3%95)
 
-### React前端相关
+## React前端相关
+
+这里主要是介绍前端部署的文档
+
 - [在Heroku上部署React App](https://github.com/luqiuyuan/reactjs_course/wiki/%E5%9C%A8Heroku%E4%B8%8A%E9%83%A8%E7%BD%B2%E7%BD%91%E9%A1%B5)
 
