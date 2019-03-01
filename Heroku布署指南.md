@@ -12,6 +12,7 @@
 10. 运行git push heroku master命令，将当前分支推送到heroku服务器的远程分支中。
 11. 至此，我们的程序已经布置到heroku服务器上了。但是，它现在还不能运行，我们还需要为其配置数据库。要配置的数据库有两个：PostgreSQL和Redis。其中PostgreSQL数据库是存放一般数据的，比如问题和回答数据，而Redis数据库，则用来保存用户的登陆状态。
 12. 打开heroku.com，你会发现在主页上多了一个服务器，即我们在第3步新建的服务器。
+![](https://ibin.co/4YhyWarnmiYu.png)
 13. 打开这个服务器，在顶部标签中找到Resources标签，打开它。这个标签会显示我们服务器上挂载的数据库和其它资源，我们也要在这里添加数据库。其实，在我们创建服务器时，heroku已经帮我们挂载好了PostgreSQL数据库，所以我们只要再添加一个Redis数据库就可以了。
 ![](https://ibin.co/w800/4YhxgSA3J6yS.png)
 14. 在Add-on一栏下的搜索框中输入redis，然后在弹出的列表中点击Redis Cloud。Heroku默认帮我们选择的套餐是一个免费套餐，足够使用，点击Provision按钮。至此我们的数据库就添加完成。
