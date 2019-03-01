@@ -1,11 +1,11 @@
 # Welcome to the reactjs_course wiki!
 
 
-## API 相关
+## 后端API 相关
 
 下面是跟我们配套的后端逻辑相关的文档
 
-#### 部署
+#### API Server部署
 
 - [在Heroku上部署你的后端API服务器](https://github.com/luqiuyuan/reactjs_course/wiki/Heroku%E5%B8%83%E7%BD%B2%E6%8C%87%E5%8D%97)
 
