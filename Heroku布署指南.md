@@ -2,7 +2,7 @@
 2. 点击右上角New按钮，点击Create new app。
 ![](https://ibin.co/4YhuBSgZFdpZ.png)
 3. 填写App name，其它项保持默认，点击Create app按钮。这样我们就成功创建了一个heroku服务器。要注意的是，这里App name要确保全世界不重名，所以我在big-fish后面又加了一个-luqiuyuan。
-![](https://ibin.co/4YhuBSgZFdpZ.png)
+![](https://ibin.co/4Yhx4ftwjnZz.png)
 4. 接下来就是把本机上的代码推送到heroku服务器上去了。为此，我们要用两个工具：heroku命令行工具和git命令行工具。
 5. 安装并安装heroku命令行工具。[下载地址](https://devcenter.heroku.com/articles/heroku-cli)
 6. 打开命令行，运行heroku login，它会打开一个网页，点击登陆按钮。然后你会发现在命令行中显示已经登陆。这一步的目的是让你的heroku命令行工具有权限访问你的heroku服务器。
@@ -15,5 +15,5 @@
 13. 打开这个服务器，在顶部标签中找到Resources标签，打开它。这个标签会显示我们服务器上挂载的数据库和其它资源，我们也要在这里添加数据库。其实，在我们创建服务器时，heroku已经帮我们挂载好了PostgreSQL数据库，所以我们只要再添加一个Redis数据库就可以了。
 ![](https://ibin.co/4YhwYpQzuJ0t.png)
 14. 在Add-on一栏下的搜索框中输入redis，然后在弹出的列表中点击Redis Cloud。Heroku默认帮我们选择的套餐是一个免费套餐，足够使用，点击Provision按钮。至此我们的数据库就添加完成。
-![](https://ibin.co/4YhwYpQzuJ0t.png)
+![](https://ibin.co/w800/4YhxgSA3J6yS.png)
 15. 下面我们需要做最后一步配置，即设置数据库表结构和导入预置数据。在命令行中运行heroku run rake db:migrate db:seed。
