@@ -54,6 +54,7 @@ see view SHOW
   "question": {
     "id": 1,
     "title": "Why human is born alone?",
+    "content": "Show me your spirit",
     "user_id": 5,
     "created_at": "2016-05-01T23:00:00.000Z",
     "updated_at": "2016-05-01T23:00:00.000Z"
@@ -69,6 +70,7 @@ see view SHOW
     {
       "id": 1,
       "title": "Why human is born alone?",
+      "content": "Show me your spirit.",
       "user_id": 5,
       "created_at": "2016-05-01T23:00:00.000Z",
       "updated_at": "2016-05-01T23:00:00.000Z"
