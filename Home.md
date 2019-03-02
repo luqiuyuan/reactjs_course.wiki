@@ -41,3 +41,11 @@
 
 - [Authentication]
 (https://github.com/luqiuyuan/reactjs_course/wiki/Authentication)
+
+### 预置数据
+
+我们的服务器数据库中，预置有4名用户：
+- i: email - i@bigfish.com & password - Ab123456
+- Harry: email - harry@bigfish.com & password - Ab123456
+- Ron: email - ron@bigfish.com & password - Ab123456
+- Hermione: email - hermione@bigfish.com & password - Ab123456
