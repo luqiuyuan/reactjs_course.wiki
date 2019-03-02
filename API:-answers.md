@@ -114,7 +114,8 @@ see view INDEX
     "question_id": 123,
     "user_id": 2345,
     "created_at": "2016-05-01T23:00:00.000Z",
-    "updated_at": "2016-05-01T23:00:00.000Z"
+    "updated_at": "2016-05-01T23:00:00.000Z",
+    "number_of_likes": 15
   }
 }
 ```
@@ -130,7 +131,8 @@ see view INDEX
       "question_id": 953,
       "user_id": 2345,
       "created_at": "2016-05-01T23:00:00.000Z",
-      "updated_at": "2016-05-01T23:00:00.000Z"
+      "updated_at": "2016-05-01T23:00:00.000Z",
+      "number_of_likes": 0
     }
   ]
 }
