@@ -70,6 +70,18 @@ see view SHOW
 || invalid_field | 参数错误 | ```{ "code": "invalid_field", "field": "user:password" }``` |
 || duplicated_field | 重复 | ```{ "code": "duplicated_field", "field": "user:email" }``` |
 
+# GET /user
+
+## response
+
+see view SHOW
+
+## statuses and errors
+
+| STATUS | ERROR TYPE | DESC | EXAMPLE |
+|--------|------------|------|---------|
+| ok (200) || 成功 ||
+
 # PATCH/PUT /user
 
 ## request
@@ -107,6 +119,18 @@ see view SHOW
 || invalid_field | 参数错误 | ```{ "code": "invalid_field", "field": "user:password" }``` |
 || duplicated_field | 重复 | ```{ "code": "duplicated_field", "field": "user:email" }``` |
 | not found (404) || 未找到 ||
+
+# DELETE /user
+
+## response
+
+see view INDEX
+
+## statuses and errors
+
+| STATUS | ERROR TYPE | DESC | EXAMPLE |
+|--------|------------|------|---------|
+| ok (200) || 成功 ||
 
 # Views
 
