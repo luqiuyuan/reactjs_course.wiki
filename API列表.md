@@ -18,7 +18,7 @@
 || POST | /questions/:question_id/answers | create an answer of a question |
 || PATCH/PUT | /answers/:id | update an answer |
 || DELETE | /answers/:id | destroy an answer |
-| likes | GET | /answers/:question_ids/likes | show multiple likes of multiple questions  |
+| likes | GET | /questions/:question_ids/likes | show multiple likes of multiple questions  |
 || GET | /answers/:answer_ids/likes | show multiple likes of multiple answers |
 | like | POST | /questions/:question_id/like | like a question |
 || DELETE | /questions/:question_id/like | unlike a question |
