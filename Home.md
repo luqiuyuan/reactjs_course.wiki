@@ -12,7 +12,7 @@
 
 ### API Server部署
 
-- [在Heroku上部署你的后端API服务器](https://github.com/luqiuyuan/reactjs_course/wiki/Heroku%E5%B8%83%E7%BD%B2%E6%8C%87%E5%8D%97)
+- [在Heroku上部署你的后端API服务器](https://github.com/luqiuyuan/reactjs_course/wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%AB%AF%E7%9A%84Heroku%E5%B8%83%E7%BD%B2%E6%8C%87%E5%8D%97)
 
 ### 数据库操作
 
