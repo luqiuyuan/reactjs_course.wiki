@@ -22,25 +22,19 @@
 
 ### API文档
 
-- [API列表]
-(https://github.com/luqiuyuan/reactjs_course/wiki/API%E5%88%97%E8%A1%A8)
+- [API列表](https://github.com/luqiuyuan/reactjs_course/wiki/API%E5%88%97%E8%A1%A8)
 
-- [API: users]
-(https://github.com/luqiuyuan/reactjs_course/wiki/API:-users)
+- [API: users](https://github.com/luqiuyuan/reactjs_course/wiki/API:-users)
 
-- [API: questions]
-(https://github.com/luqiuyuan/reactjs_course/wiki/API:-questions)
+- [API: questions](https://github.com/luqiuyuan/reactjs_course/wiki/API:-questions)
 
-- [API: answers]
-(https://github.com/luqiuyuan/reactjs_course/wiki/API:-answers)
+- [API: answers](https://github.com/luqiuyuan/reactjs_course/wiki/API:-answers)
 
-- [API: likes]
-(https://github.com/luqiuyuan/reactjs_course/wiki/API:-likes)
+- [API: likes](https://github.com/luqiuyuan/reactjs_course/wiki/API:-likes)
 
-- [API: user_tokens]
+- [API: user_tokens](https://github.com/luqiuyuan/reactjs_course/wiki/API:-user_tokens)
 
-- [Authentication]
-(https://github.com/luqiuyuan/reactjs_course/wiki/Authentication)
+- [Authentication](https://github.com/luqiuyuan/reactjs_course/wiki/Authentication)
 
 ### 预置数据
 
