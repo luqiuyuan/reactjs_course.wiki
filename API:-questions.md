@@ -40,6 +40,7 @@ see view INDEX
 {
   "question": {
     "title": "You are the apple of my eyes",
+    "content": "Really?"
   }
 }
 ```
