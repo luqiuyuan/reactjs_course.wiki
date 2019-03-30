@@ -1,9 +1,9 @@
 | VERB | PATH | DESC |
 |------|------|------|
-| PATCH | /questions/:id/like | like a question |
+| POST | /questions/:id/like | like a question |
 | DELETE | /questions/:id/like | unlike a question |
 
-# PATCH /questions/:id/like
+# POST /questions/:id/like
 
 ## response
 
